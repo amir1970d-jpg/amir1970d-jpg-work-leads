@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "status": [
   {
    "name": "جابینجا",
@@ -10,7 +10,7 @@
   {
    "name": "پونیشا",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://ponisha.ir/search/%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2"
+   "error": "503 Server Error: Service Unavailable for url: https://ponisha.ir/search/%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2"
   },
   {
    "name": "خانه سینما",
