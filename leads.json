@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "status": [
   {
    "name": "جابینجا",
@@ -10,13 +10,12 @@
   {
    "name": "پونیشا",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://ponisha.ir/search/%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2"
+   "error": "HTTPSConnectionPool(host='ponisha.ir', port=443): Max retries exceeded with url: /search/%D9%81%DB%8C%D9%84%D9%85%D8%B3%D8%A7%D8%B2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ponisha.ir', p"
   },
   {
    "name": "خانه سینما",
-   "ok": true,
-   "found": 0,
-   "new": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.khanehcinema.ir', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl."
   }
  ],
  "items": []
